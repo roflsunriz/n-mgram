@@ -1,5 +1,6 @@
 # 調査知見
 
+- 2026-12-20: TypeScript 7.1.2とBun 1.5.0へ移行し、ESLint／PrettierをBunネイティブlint／formatへ置換した。Vite 8.4.4で監査0件、native lint／format・型検査・130件のVitest・Web buildが成功した。
 - 非公式APIはread-only利用に限定し、認証・更新・管理APIを実装しない。全responseとHTTPS画像URLをruntime検証し、頻度を抑える。
 - Tauri pluginはnpm版とRust crate版のmajor/minorを揃える。片側だけのDependabot PRはWindows/Android両方でcompile失敗するため、公開済みnpm版を確認して同じPRで更新する。
 - React と React DOM は完全に同じバージョンを使用する。Dependabot が片方だけ更新した場合は、同じ PR で対となるパッケージと lockfile を更新する。

@@ -1,5 +1,10 @@
 # 検証手順
 
+## 2026-12-20: TypeScript 7.1・Bun 1.5への移行
+
+- Bun 1.5.0でTypeScript 7.1.2、native lint／format、型検査、130件のVitest、Web build、依存監査を実行し、すべて成功した。Vite 8.4.4で脆弱性0件を確認した。
+- Chrome E2E、TauriのWindows／Androidビルド、公開済み配布物の確認は今回実施していない。
+
 ## 2026-11-10: README本文と配布情報の整備
 
 - 変更したMarkdown文書はプロジェクトのPrettier設定で整形し、対象ファイルの整形検査に合格した。
